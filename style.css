@@ -34,16 +34,21 @@ body {
 }
 
 @keyframes float {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0) translateX(0);
         opacity: 0;
     }
+
     10% {
         opacity: 1;
     }
+
     90% {
         opacity: 1;
     }
+
     100% {
         transform: translateY(-100vh) translateX(100px);
         opacity: 0;
@@ -62,7 +67,7 @@ h1 {
     font-size: 5rem;
     font-weight: 900;
     color: #fff;
-    text-shadow: 
+    text-shadow:
         0 0 10px rgba(255, 255, 255, 0.8),
         0 0 20px rgba(255, 255, 255, 0.6),
         0 0 30px rgba(255, 255, 255, 0.4),
@@ -77,15 +82,16 @@ h1 {
 
 @keyframes glow {
     from {
-        text-shadow: 
+        text-shadow:
             0 0 10px rgba(255, 255, 255, 0.8),
             0 0 20px rgba(255, 255, 255, 0.6),
             0 0 30px rgba(255, 255, 255, 0.4),
             0 0 40px #667eea,
             0 0 70px #667eea;
     }
+
     to {
-        text-shadow: 
+        text-shadow:
             0 0 20px rgba(255, 255, 255, 1),
             0 0 30px rgba(255, 255, 255, 0.8),
             0 0 40px rgba(255, 255, 255, 0.6),
@@ -101,6 +107,7 @@ h1 {
         transform: translateY(-100px);
         opacity: 0;
     }
+
     to {
         transform: translateY(0);
         opacity: 1;
@@ -113,9 +120,12 @@ h1 {
 }
 
 @keyframes float-container {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0px);
     }
+
     50% {
         transform: translateY(-20px);
     }
@@ -154,10 +164,13 @@ h1 {
 }
 
 @keyframes pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: scale(1);
         opacity: 0.3;
     }
+
     50% {
         transform: scale(1.2);
         opacity: 0.1;
@@ -176,10 +189,13 @@ h1 {
 }
 
 @keyframes sparkle {
-    0%, 100% {
+
+    0%,
+    100% {
         opacity: 0;
         transform: scale(0);
     }
+
     50% {
         opacity: 1;
         transform: scale(1);
@@ -191,7 +207,10 @@ h1 {
     h1 {
         font-size: 3rem;
     }
-    .circle1, .circle2, .circle3 {
+
+    .circle1,
+    .circle2,
+    .circle3 {
         display: none;
     }
 }
